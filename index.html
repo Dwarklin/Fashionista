@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fashion Store</title>
+    <link rel="icon" href="logo.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo"><img src="logo.svg" alt="Fashion Store Logo"></div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#shop">Shop</a></li>
+                <li><a href="#new-arrivals">New Arrivals</a></li>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="burger">
+                <div class="line1"></div>
+                <div class="line2"></div>
+                <div class="line3"></div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <h1><img src="https://via.placeholder.com/30x30?text=✨" alt="Sparkle Icon" style="vertical-align: middle; margin-right: 10px;">Discover Your Style</h1>
+            <p>Explore our latest collection of trendy fashion.</p>
+            <button class="btn">Shop Now</button>
+        </section>
+
+        <section id="shop" class="products">
+            <h2>Our Products</h2>
+            <div class="product-grid">
+                <!-- Product cards will be dynamically loaded here -->
+                <div class="product-card">
+                    <img src="https://static.photos/300/400" alt="Elegant Dress">
+                    <h3>Elegant Dress</h3>
+                    <p>$79.99</p>
+                    <button class="btn">Add to Cart</button>
+                </div>
+                <div class="product-card">
+                    <img src="https://static.photos/300/400" alt="Stylish Dress">
+                    <h3>Stylish Jeans</h3>
+                    <p>$49.99</p>
+                    <button class="btn">Add to Cart</button>
+                </div>
+                <div class="product-card">
+                    <img src="https://static.photos/300/400" alt="Casual Dress">
+                    <h3>Casual Shirt</h3>
+                    <p>$34.99</p>
+                    <button class="btn">Add to Cart</button>
+                </div>
+                <div class="product-card">
+                    <img src="https://static.photos/300/400" alt="Summer Dress">
+                    <h3>Summer Skirt</h3>
+                    <p>$29.99</p>
+                    <button class="btn">Add to Cart
+                </div>
+                <div class="product-card">
+                    <img src="https://static.photos/300/400" alt="New Product">
+                    <h3>New Product</h3>
+                    <p>$59.99</p>
+                    <button class="btn">Add to Cart</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="new-arrivals" class="new-arrivals">
+            <h2>New Arrivals</h2>
+            <div class="arrival-grid">
+                <div class="arrival-item">
+                    <img src="https://static.photos/400/300" alt="Spring Dress Collection">
+                    <h3>Spring Collection</h3>
+                    <p>Fresh styles for the new season.</p>
+                </div>
+                <div class="arrival-item">
+                    <img src="https://static.photos/400/300" alt="Limited Edition Dress">
+                    <h3>Limited Edition</h3>
+                    <p>Exclusive designs, only for a short time.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="about-us">
+            <h2>About Us</h2>
+            <p>Welcome to Fashionista, your ultimate destination for the latest trends and timeless elegance in fashion. We are passionate about helping you discover and express your unique style through high-quality apparel and accessories.</p>
+            <p>Founded in 2023, Fashionista was born out of a desire to create a seamless and inspiring online shopping experience. We believe that fashion is more than just clothing; it's a form of self-expression, confidence, and art. Our curated collections feature a blend of contemporary designs and classic pieces, ensuring there's something for every taste and occasion.</p>
+            <p>At Fashionista, we are committed to:</p>
+            <ul>
+                <li><strong>Quality:</strong> We meticulously select our products from trusted designers and manufacturers, ensuring durability, comfort, and style.</li>
+                <li><strong>Style:</strong> Our team of fashion enthusiasts stays ahead of the curve, bringing you the freshest trends and timeless classics that elevate your wardrobe.</li>
+                <li><strong>Customer Satisfaction:</strong> Your happiness is our priority. We strive to provide exceptional customer service, from easy navigation on our site to swift delivery and hassle-free returns.</li>
+                <li><strong>Sustainability:</strong> We are continuously working towards more sustainable practices, partnering with brands that share our commitment to ethical production and environmental responsibility.</li>
+            </ul>
+            <p>Thank you for choosing Fashionista. We invite you to explore our collections and embark on a journey of style with us.</p>
+        </section>
+
+        <section id="contact" class="contact-us">
+            <h2>Contact Us</h2>
+            <p>Have questions? Reach out to us!</p>
+            <form>
+                <input type="text" placeholder="Your Name">
+                <input type="email" placeholder="Your Email">
+                <textarea placeholder="Your Message"></textarea>
+                <button type="submit" class="btn">Send Message</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2023 Fashionista. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
